@@ -78,10 +78,11 @@ public class MainActivity extends AppCompatActivity {
                     calendar.set(Calendar.DAY_OF_MONTH,i);
                     calendar.set(Calendar.MONTH,i1);
                     calendar.set(Calendar.YEAR,i2);
+
+
                 }
             },2026,01,01);
             datePicker.show();
-
         }
     }
 
@@ -92,8 +93,6 @@ public class MainActivity extends AppCompatActivity {
             calendar.set(Calendar.MINUTE,binding.time.getMinute());
             calendar.set(Calendar.HOUR,binding.time.getHour());
         }
-        binding.name.getText().toString();
-        binding.purpouse.getText().toString();
-
+        binding.out.setText(binding.name.getText().toString() +" "+ binding.purpouse.getText().toString() +" "+ binding.age.getProgress() +" "+ calendar.get(Calendar.HOUR) +" "+ calendar.get(Calendar.MINUTE));
     }
 }
